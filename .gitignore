@@ -1,0 +1,33 @@
+# Go build artifacts
+bin/
+*.exe
+*.exe~
+*.out
+*.test
+
+# Coverage
+coverage.out
+
+# Logs / temp
+*.log
+tmp/
+logs/
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS files
+.DS_Store
+
+# Env / secrets
+.env
+.env.*
+*.env
+
+# Docker data
+docker-data/
+postgres-data/
+redis-data/

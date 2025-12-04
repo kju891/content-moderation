@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package moderation;
+
+option go_package = "content/proto/moderationpb";
+
+service ModerationService {
+  rpc GetMessageStatus (StatusRequest) returns (StatusResponse);
+}
+
+message StatusRequest {
+  int32 message_id = 1;
+}
+
+message StatusResponse {
+  int32 message_id = 1;
+  string status = 2;
+}
